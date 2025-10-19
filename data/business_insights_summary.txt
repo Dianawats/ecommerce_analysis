@@ -1,0 +1,24 @@
+BUSINESS INSIGHTS SUMMARY
+==================================================
+
+KEY METRICS:
+- total_orders: 10000
+- total_customers: 4337
+- total_revenue: 6422495.9
+- avg_order_value: 531.8396737330243
+- avg_monthly_orders: 416.6666666666667
+- repeat_customer_rate: 68.71109061563293
+- avg_delivery_time: 9.0
+- avg_review_score: 2.998810776678594
+- satisfaction_rate: 18.27184803382174
+
+STRATEGIC RECOMMENDATIONS:
+1. [High Priority] Focus marketing efforts on Electronics category (BRL 630,670 revenue)
+   Expected Impact: Increase overall revenue by 15-20%
+
+2. [Medium Priority] Strengthen logistics and marketing in SP (top performing region)
+   Expected Impact: Expand market share in high-potential region
+
+3. [Medium Priority] Implement quality control measures and gather customer feedback
+   Expected Impact: Improve customer satisfaction scores
+

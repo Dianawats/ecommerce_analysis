@@ -1,0 +1,10 @@
+Metric,Value
+total_orders,10000.0
+total_customers,4337.0
+total_revenue,6422495.9
+avg_order_value,531.8396737330243
+avg_monthly_orders,416.6666666666667
+repeat_customer_rate,68.71109061563293
+avg_delivery_time,9.0
+avg_review_score,2.998810776678594
+satisfaction_rate,18.27184803382174
